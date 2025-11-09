@@ -1,0 +1,7 @@
+16:05:58.441 [main] INFO  api.test.usertests - ******Creating User*****
+16:06:01.460 [main] INFO  api.test.usertests - ******Created User*****
+16:06:03.483 [main] INFO  api.test.usertests - ******Reading User information*****
+16:06:05.092 [main] INFO  api.test.usertests - ******User information displayed*****
+16:06:06.100 [main] INFO  api.test.usertests - ******Updating User information*****
+16:06:09.663 [main] INFO  api.test.usertests - ******User information Updated*****
+16:06:10.674 [main] INFO  api.test.usertests - ******User information Deleting*****
